@@ -1,6 +1,6 @@
 cask "macexplorer" do
-  version "0.2.0"
-  sha256 "ba117a12d199b343774586c4b579fb2f850ed03f4b4308162c2857ac004f1cfd"
+  version "0.3.0"
+  sha256 "c964002b7c030fae9fa48fdfe9868fea39285a33973b5d22ce49161a05fe7971"
 
   url "https://github.com/EdwardSkrobala/MacExplorer/releases/download/v#{version}/MacExplorer-#{version}-arm64.zip"
   name "MacExplorer"
